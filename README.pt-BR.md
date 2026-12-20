@@ -4,6 +4,10 @@
 
 Player de baixa latência para adaptadores baratos de captura HDMI para USB (MacroSilicon **MS2109**, que aparece no Windows como **"USB Video"**), com vídeo e áudio. Feito para jogar um console (PS5) no monitor do PC sem OBS.
 
+<p align="center">
+  <img src="https://cdn.awsli.com.br/2500x2500/2895/2895996/produto/381368287/adaptador-placa-de-captura-usb-x-hdmi-2-0-11f8c0b2-z4y10milvy.jpg" alt="Adaptador de captura HDMI para USB" width="320">
+</p>
+
 ## Recursos
 
 - Vídeo via Media Foundation (MJPEG, decodificado na CPU), áudio via WASAPI na saída padrão do Windows.

@@ -4,6 +4,10 @@
 
 Low-latency player for cheap HDMI-to-USB capture dongles (MacroSilicon **MS2109**, shown in Windows as **"USB Video"**), with video and audio. Made for playing a console (PS5) on a PC monitor without OBS.
 
+<p align="center">
+  <img src="https://cdn.awsli.com.br/2500x2500/2895/2895996/produto/381368287/adaptador-placa-de-captura-usb-x-hdmi-2-0-11f8c0b2-z4y10milvy.jpg" alt="HDMI to USB capture dongle" width="320">
+</p>
+
 ## Features
 
 - Video via Media Foundation (MJPEG, decoded on the CPU), audio via WASAPI on the default Windows output.
